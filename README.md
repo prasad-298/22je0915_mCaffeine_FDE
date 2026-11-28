@@ -1,6 +1,6 @@
 # PEP Brands — Purchase Order Approval Tool
 
-**Admission number:** 22JE0915  **Full name:** [YOUR_FULL_NAME]
+**Admission number:** 22JE0915  **Full name:** Shivprasad Nirmale
 
 A small internal web app that replaces the inbox-and-spreadsheet PO process: creators upload PO PDFs that are read and checked automatically, Finance approves or rejects them, and every action is recorded. All rules are enforced by the server and the database.
 
