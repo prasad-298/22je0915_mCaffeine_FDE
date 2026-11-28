@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Only Tailwind utilities are @applied here (Tailwind v4 cannot @apply custom classes). */
+.input {
+  @apply w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 disabled:bg-slate-100 disabled:text-slate-600;
+}
+.input-error {
+  @apply border-red-500 bg-red-50 focus:border-red-500 focus:ring-red-200;
+}
+.btn, .btn-primary, .btn-secondary, .btn-success, .btn-danger {
+  @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium shadow-sm transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-primary { @apply bg-indigo-600 text-white hover:bg-indigo-700; }
+.btn-secondary { @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-50; }
+.btn-success { @apply bg-emerald-600 text-white hover:bg-emerald-700; }
+.btn-danger { @apply bg-red-600 text-white hover:bg-red-700; }
+.card { @apply rounded-lg border border-slate-200 bg-white shadow-sm; }
+.label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500; }
+.th { @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-slate-500; }
+.td { @apply px-3 py-2 text-sm; }
