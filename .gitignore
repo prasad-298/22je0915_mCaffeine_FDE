@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+.vercel
+*.log
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Assignment brief (not ours to publish)
+PEP Brands FDE Technical Assignment.pdf
